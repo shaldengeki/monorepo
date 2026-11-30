@@ -357,8 +357,8 @@
     "https://bcr.bazel.build/modules/grpc/1.71.0/MODULE.bazel": "7fcab2c05530373f1a442c362b17740dd0c75b6a2a975eec8f5bf4c70a37928a",
     "https://bcr.bazel.build/modules/grpc/1.74.1/MODULE.bazel": "09523be10ba2bfd999683671d0f8f22fb5b20ec77ad89b05ef58ff19a1b65c82",
     "https://bcr.bazel.build/modules/grpc/1.76.0.bcr.1/MODULE.bazel": "09b252536112acccdc7547cdfe16526a46408f570263f71491c813315f2efc45",
-    "https://bcr.bazel.build/modules/grpc/1.85.1/MODULE.bazel": "1db5ef81e6d4e0ac21d6d8272f71e9537e883a9c7029b1ab57848ac570ef1b86",
-    "https://bcr.bazel.build/modules/grpc/1.85.1/source.json": "1805aee0baacf9f83ec3bfac578673f857650c301a713111d6402e76916b26a3",
+    "https://bcr.bazel.build/modules/grpc/1.85.4/MODULE.bazel": "a5443f5bcb54a94e7709f877bdff6b33ac1dfc7677701af38befe5ba879ec18f",
+    "https://bcr.bazel.build/modules/grpc/1.85.4/source.json": "58124de30eddf2a1db7644ad8c0cfaa486be8e63f515a3959d93ea88e0db34cb",
     "https://bcr.bazel.build/modules/hermetic_launcher/0.0.17/MODULE.bazel": "afa67883ae04001c93578f80c39e5ec9231ae670978bc380778baf66e1936ad5",
     "https://bcr.bazel.build/modules/hermetic_launcher/0.0.17/source.json": "46ee01ccb275e46f59a3c070f91be52eb113405efe577a99365dd69f168713ef",
     "https://bcr.bazel.build/modules/jq.bzl/0.1.0/MODULE.bazel": "2ce69b1af49952cd4121a9c3055faa679e748ce774c7f1fda9657f936cae902f",
@@ -1033,7 +1033,7 @@
     "@@grpc+//bazel:extensions.bzl%exec_properties": {
       "general": {
         "bzlTransitiveDigest": "C9g6ijTS6Lje+XG5c5mDmAaZaTlui4lk3BEeg1bUjFA=",
-        "usagesDigest": "YzN9X5qPQE3EmTvDpCGQicEEgASMlPpqQntAJeBE9gI=",
+        "usagesDigest": "+UrIh0oz8NiXSrQor+xH9pM3Rxdf73tOyT1aYwnvcek=",
         "recordedInputs": [
           "REPO_MAPPING:grpc+,bazel_toolchains grpc++http_archive+bazel_toolchains"
         ],
