@@ -6,8 +6,8 @@ settings:
 
 dependencies:
   '@apollo/client':
-    specifier: ^4.3.8
-    version: 4.3.8(graphql@17.1.0)(react-dom@19.3.1)(react@19.3.1)(rxjs@7.8.2)
+    specifier: ^4.3.9
+    version: 4.3.9(graphql@17.1.0)(react-dom@19.3.1)(react@19.3.1)(rxjs@7.8.2)
   '@headlessui/react':
     specifier: ^2.2.10
     version: 2.2.10(react-dom@19.3.1)(react@19.3.1)
@@ -57,8 +57,8 @@ dependencies:
     specifier: ^2.0.1
     version: 2.0.1
   plotly.js-basic-dist:
-    specifier: ^4.3.0
-    version: 4.3.0
+    specifier: ^4.3.1
+    version: 4.3.1
   react:
     specifier: ^19.3.1
     version: 19.3.1
@@ -95,8 +95,8 @@ devDependencies:
     specifier: ^16.3.2
     version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0)(@types/react@19.3.3)(react-dom@19.3.1)(react@19.3.1)
   '@testing-library/user-event':
-    specifier: ^14.6.13
-    version: 14.6.13(@testing-library/dom@10.4.2)
+    specifier: ^14.6.14
+    version: 14.6.14(@testing-library/dom@10.4.2)
   '@tsconfig/create-react-app':
     specifier: ^2.0.12
     version: 2.0.12
@@ -104,8 +104,8 @@ devDependencies:
     specifier: ^30.0.0
     version: 30.0.0
   '@types/lodash':
-    specifier: ^4.17.27
-    version: 4.17.27
+    specifier: ^4.17.28
+    version: 4.17.28
   '@types/node':
     specifier: ^26.6.11
     version: 26.6.11
@@ -179,8 +179,8 @@ packages:
     resolution: {integrity: sha512-6OzddxPio9UiWTCemp4N8cYLV2ZN1ncRnV1cVGtve7dhPOtRkleRyx32GQCYSwDYgaHU3USMm84tNsvKzRCa1Q==}
     dev: true
 
-  /@apollo/client@4.3.8(graphql@17.1.0)(react-dom@19.3.1)(react@19.3.1)(rxjs@7.8.2):
-    resolution: {integrity: sha512-g04oCNYjbbjpecZmcUOE0fZLt3vMFwoZJ+o4iu0N3bDDhMR95/ZVzWL9v3mM7WDSPxI0++P2348yAbSWceLoZA==}
+  /@apollo/client@4.3.9(graphql@17.1.0)(react-dom@19.3.1)(react@19.3.1)(rxjs@7.8.2):
+    resolution: {integrity: sha512-frItgRgkvKsnoxU+U8aaiZgDw3VNIlkVuGZRfcZ3Qm0pxcmWuTYNWvZhRjoe9HZC0r5pEtHyo2OILHydRqwGzQ==}
     peerDependencies:
       graphql: ^16.0.0 || ^17.0.0
       graphql-ws: ^5.5.5 || ^6.0.3
@@ -219,6 +219,15 @@ packages:
       '@csstools/css-parser-algorithms': 3.0.5(@csstools/css-tokenizer@3.0.4)
       '@csstools/css-tokenizer': 3.0.4
       lru-cache: 10.4.3
+    dev: true
+
+  /@babel/code-frame@7.29.17:
+    resolution: {integrity: sha512-IdlVpcDeoDATtN2cfmnVk0A4XJKhu7SlpGuSaiOFdko09YC1MD07WokWUSEdw5R2o4o8VObX2LzViQW6VXnzkA==}
+    engines: {node: '>=6.9.0'}
+    dependencies:
+      '@babel/helper-validator-identifier': 7.29.17
+      js-tokens: 4.0.0
+      picocolors: 1.1.1
     dev: true
 
   /@babel/code-frame@7.29.7:
@@ -310,6 +319,11 @@ packages:
     resolution: {integrity: sha512-Pb5ijPrZ89GDH8223L4UP8i6QApWxs04RbPQJTeWDV0/keR2E36MeKnyr6LYmUUvqRRI+Iv87SuF1W6ErINzYw==}
     engines: {node: '>=6.9.0'}
 
+  /@babel/helper-validator-identifier@7.29.17:
+    resolution: {integrity: sha512-AG+olLB+teKhkQ2WYJeaZqJwNLjtWTz1waQIP/tEYITzVzpdHLP7IXx2c/bH2JTsNCgvWlkqdCv91xcb8lul8Q==}
+    engines: {node: '>=6.9.0'}
+    dev: true
+
   /@babel/helper-validator-identifier@7.29.7:
     resolution: {integrity: sha512-qehxGkRj55h/ff8EMaJ+cYhyaKlHIxqYDn682wQD7RNp9UujOQsHog2uS0r2vzr4pW+sXf90NeeayjcNaX3fFg==}
     engines: {node: '>=6.9.0'}
@@ -352,8 +366,8 @@ packages:
       '@babel/helper-plugin-utils': 7.29.7
     dev: false
 
-  /@babel/runtime@7.29.16:
-    resolution: {integrity: sha512-LKBjGopxrQE0aFucNL69OyyyF143MOWUULEOftU3oCgyD35Sy84UUpVnt/sNvTb7ZmCyALSt7om+fojlW35zYQ==}
+  /@babel/runtime@7.29.17:
+    resolution: {integrity: sha512-CvlZdpED5dsu21yK0DfpXksJWt1zeW09lY49hp7P9cA5Qedx/QkwEs1PfluSJjijH9i94oT9LmtgGWlPY8ISzw==}
     engines: {node: '>=6.9.0'}
     dev: true
 
@@ -690,7 +704,7 @@ packages:
     dependencies:
       '@eslint/object-schema': 3.0.5
       debug: 4.4.3
-      minimatch: 11.0.9
+      minimatch: 11.0.10
     transitivePeerDependencies:
       - supports-color
     dev: true
@@ -1647,8 +1661,8 @@ packages:
     resolution: {integrity: sha512-yzr2S9HyAIdhz2/6qHgbs665Q7PKVcDF05vsOlHPxG1mo36gKVesdYVeDLnXgfjJ03CrKRk08knc6+E/9m8v2Q==}
     engines: {node: '>=18'}
     dependencies:
-      '@babel/code-frame': 7.29.7
-      '@babel/runtime': 7.29.16
+      '@babel/code-frame': 7.29.17
+      '@babel/runtime': 7.29.17
       '@types/aria-query': 5.0.4
       aria-query: 5.3.0
       dom-accessibility-api: 0.5.16
@@ -1700,8 +1714,8 @@ packages:
       react-dom: 19.3.1(react@19.3.1)
     dev: true
 
-  /@testing-library/user-event@14.6.13(@testing-library/dom@10.4.2):
-    resolution: {integrity: sha512-2LVZGptuB5un1Cu/u31o9adkCwbsUTMp4B4p04xupI7uobvTIpgKidSdShqZiReo/mQmvR9xjgdgTgge4oAbYA==}
+  /@testing-library/user-event@14.6.14(@testing-library/dom@10.4.2):
+    resolution: {integrity: sha512-N2IuJHrFLa4uEpVzOqMjwoFJ26PLjbEZnX+8ogaDKRcKyKGb5WviZW4IZ1zOQZJzIZGpB0ESkG4QTjJ4ViiYtA==}
     engines: {node: '>=12', npm: '>=6'}
     peerDependencies:
       '@testing-library/dom': '>=7.21.4'
@@ -1713,35 +1727,35 @@ packages:
     resolution: {integrity: sha512-MXHiZGDVX+izsD/UjrW8Y0yUj5EWqHSYzgBeWJzFeY6V8aRUirJ92HZIipmVxadksID7TVcGswmfqvsL7oN4tA==}
     dev: true
 
-  /@turf/area@7.4.0:
-    resolution: {integrity: sha512-B7q5f6QwKIxxbl4/L59lAYA+FF7h2hv6st96PuKue0TGCYGSxAG/lV8LHSPUSOuOrLywN4jytJcKK3vOFBs7Nw==}
+  /@turf/area@7.5.1:
+    resolution: {integrity: sha512-T5fJSnEIJ3MZCf92ffse6SKi1wR2rmIeep4VMLhQ5J8JNxsZ/AyQwDve3LbEUPQQbShbG9Mk7TOGE1+BEVR85Q==}
     dependencies:
-      '@turf/helpers': 7.4.0
-      '@turf/meta': 7.4.0
+      '@turf/helpers': 7.5.1
+      '@turf/meta': 7.5.1
       '@types/geojson': 7946.0.16
       tslib: 2.9.1
     dev: false
 
-  /@turf/centroid@7.4.0:
-    resolution: {integrity: sha512-WglCFe+TnMqeYa/LcbUp37NgIF0zHTNYmlxwUm40fyyzyLsYeDq4dgFWLTYpvRNqb5oIMV6xsBjSf+vCPtVJ6w==}
+  /@turf/centroid@7.5.1:
+    resolution: {integrity: sha512-jRCq029paRxqKlQ95/QxE+PPH7PL3muKqz8q80JV55S6ARb2y0GZ4dsKEcuqOzgVO8v7WFX7LZwPvcQlRWDWuQ==}
     dependencies:
-      '@turf/helpers': 7.4.0
-      '@turf/meta': 7.4.0
+      '@turf/helpers': 7.5.1
+      '@turf/meta': 7.5.1
       '@types/geojson': 7946.0.16
       tslib: 2.9.1
     dev: false
 
-  /@turf/helpers@7.4.0:
-    resolution: {integrity: sha512-7PAwLZqOdRzTI5g9bHvUwlloAXPDH/mlajtryk0tw4ZwGMtmXsAyF4QundsAMfy4u48Fyd3AUqMXY0SMxqJGWg==}
+  /@turf/helpers@7.5.1:
+    resolution: {integrity: sha512-tPEbYTnpOqiu+jjjawSX5h36E4GDtXh+Ip2e/OeAf9PDnBt058nB2f2jl5hjEqNSQPU/GmL4asFXWZOx2FD9AA==}
     dependencies:
       '@types/geojson': 7946.0.16
       tslib: 2.9.1
     dev: false
 
-  /@turf/meta@7.4.0:
-    resolution: {integrity: sha512-3cLUvlEyDuSnMSzrjhaLAEiYR8xhbfWyTVQlrlEw40xL81d4KF4PqUWbjTXKpXZStdYbet2GCurl79KMypNw6g==}
+  /@turf/meta@7.5.1:
+    resolution: {integrity: sha512-yx99toFmfcnE8QR6hPHY5PD8h2dPjZnljbWSxqPqeH/lB3lyGPVDtMLCxAkVk2j0nhktPJkszQinti5T6A2fMg==}
     dependencies:
-      '@turf/helpers': 7.4.0
+      '@turf/helpers': 7.5.1
       '@types/geojson': 7946.0.16
       tslib: 2.9.1
     dev: false
@@ -1862,8 +1876,8 @@ packages:
       '@types/node': 26.6.11
     dev: false
 
-  /@types/lodash@4.17.27:
-    resolution: {integrity: sha512-VenMRv/eKNrspX9v3H4dbmjsrnCOYdYBG3kxXKk3dG6X+urBGcj2Prww3xw1U5K4FV/mE4h5GbWd0szEKf+9ew==}
+  /@types/lodash@4.17.28:
+    resolution: {integrity: sha512-2iP9dTMtHQOGZq086o7CyIVz5h3hCS7xqG1dZg3hfbxqcB5/ZaFD+vOp9ebR8YlbCQr84OQjBiv/qgITjHSrYA==}
     dev: true
 
   /@types/node@26.6.11:
@@ -2670,6 +2684,13 @@ packages:
 
   /brace-expansion@5.1.0:
     resolution: {integrity: sha512-aa11Dv491GKnYqxaul3aRJ0szew7yMJMfZPnqD44NjGrZXoj62l41OEDDpdpC4eE2P88vBFfLuSyRhpG91NUvg==}
+    engines: {node: 20 || >=22}
+    dependencies:
+      balanced-match: 4.0.4
+    dev: true
+
+  /brace-expansion@5.1.2:
+    resolution: {integrity: sha512-ELhY3JEerIBbhgW+rh0/8glkZAaMqn1x3BAvp3yTULSEGozMK/5PT6WTdBgsdvJqwwmv7MAQNOydfYbvK1Vgfw==}
     engines: {node: 20 || >=22}
     dependencies:
       balanced-match: 4.0.4
@@ -3516,7 +3537,7 @@ packages:
       imurmurhash: 0.1.4
       is-glob: 4.0.3
       json-stable-stringify-without-jsonify: 1.0.1
-      minimatch: 11.0.9
+      minimatch: 11.0.10
       natural-compare: 1.4.0
       optionator: 0.9.4
     transitivePeerDependencies:
@@ -3689,7 +3710,7 @@ packages:
     resolution: {integrity: sha512-f++BY9pTk+983xK1FLzlLpmM0i0z+jHmx3QESGkURMXujQZz1k5wzwX6hjnQ8goaD0B+sYnDK1yZ6MTyZfUaqA==}
     dependencies:
       cacheable: 2.5.0
-      flatted: 3.4.4
+      flatted: 3.6.1
       hookified: 1.15.1
     dev: true
 
@@ -3698,8 +3719,8 @@ packages:
     hasBin: true
     dev: true
 
-  /flatted@3.4.4:
-    resolution: {integrity: sha512-5+ybhBZANEJxaH3X5evAFatUxLfEHSr7n6kYJ+1Qd0mUqr4eu9gIf6GDbWHf8RJijHrjjO8G+la14SlL2SeS1Q==}
+  /flatted@3.6.1:
+    resolution: {integrity: sha512-y+dSAAo8rcx1/R6Z3XbZkNN2bou7nx+EhemVqSpklBZdLCxJbtCG4WnuGXrDanpFht8umbN0+4BLlf8wtDoLhg==}
     dev: true
 
   /flatten-vertex-data@1.0.2:
@@ -4850,6 +4871,14 @@ packages:
       webpack: 5.113.0(postcss@8.5.28)(webpack-cli@7.3.1)
     dev: true
 
+  /minimatch@11.0.10:
+    resolution: {integrity: sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==}
+    engines: {node: 20 || >=22}
+    dependencies:
+      '@isaacs/nonrecursive-glob-match': 1.1.0
+      brace-expansion: 5.1.2
+    dev: true
+
   /minimatch@11.0.9:
     resolution: {integrity: sha512-KCFkfyjqerNlSstjlhIGNXIKZGA/6O4V4RlhZ+Dsr621SPPw0mzlypE9D9ZOoPiVefHID+j7/XuMMlqfD/F60Q==}
     engines: {node: 20 || >=22}
@@ -5263,8 +5292,8 @@ packages:
     engines: {node: '>=0.10.0'}
     dev: false
 
-  /plotly.js-basic-dist@4.3.0:
-    resolution: {integrity: sha512-SfDn/cxfl4qcBhrKuNFNc3vIFbiiNk5Su/DktJUneBesubeeDxy0/kYDON4kxUY6rg8DZAd9658id9zvwVkv2w==}
+  /plotly.js-basic-dist@4.3.1:
+    resolution: {integrity: sha512-YRPpME/YLztTGjdjyzvTeqyP3uYbDfasZXap5rwaXXEBgdGD9SBhXavrrLNKZDpdgYIEjrNpsImMaRAdQ7Hy7A==}
     dev: false
 
   /plotly.js@4.3.1(@types/react@19.3.3)(react@19.3.1):
@@ -5276,9 +5305,9 @@ packages:
       '@plotly/d3-sankey-circular': 0.33.1
       '@plotly/point-cluster': 3.1.9
       '@plotly/regl': 2.1.2
-      '@turf/area': 7.4.0
-      '@turf/centroid': 7.4.0
-      '@turf/meta': 7.4.0
+      '@turf/area': 7.5.1
+      '@turf/centroid': 7.5.1
+      '@turf/meta': 7.5.1
       '@types/d3': 3.5.53
       base64-arraybuffer: 1.0.2
       country-iso-search: 0.1.2
