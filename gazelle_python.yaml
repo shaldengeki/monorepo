@@ -7,14 +7,15 @@
 manifest:
   modules_mapping:
     24eba0d76380778f559b__mypyc: isort
+    279f5fe85c457387deb8__mypyc: black
     6ec57f84c680d3a3778b__mypyc: mypy
-    85cae5375ceb5d1ca6c6__mypyc: black
     alembic: alembic
     asn1crypto: asn1crypto
     ast_serialize: ast_serialize
     astroid: astroid
     black: black
     blackd: black
+    blackd_format: black
     blib2to3: black
     blinker: blinker
     boto3: boto3
@@ -94,4 +95,4 @@ manifest:
     zipp: zipp
   pip_repository:
     name: py_deps
-integrity: 29ec1cd7002f343d728f749ed95f08edc6b364ed53210fa050e20f9d9bea6bb4
+integrity: a025dbce0587313b5f1a541acbc099fe4ff165f0dcd503c28b665628594d9eb5
