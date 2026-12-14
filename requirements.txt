@@ -13,7 +13,7 @@ Flask
 flask-cors
 Flask-Migrate
 Flask-SQLAlchemy
-graphql-core==3.2.12
+graphql-core==3.3.2
 graphql-server[flask]
 identify
 importlib-metadata
@@ -27,7 +27,7 @@ pathspec
 pg8000
 platformdirs
 pre-commit
-protobuf>=7.36.2
+protobuf>=7.37.0
 pysocks
 pytest
 pyyaml
