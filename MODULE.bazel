@@ -15,7 +15,7 @@ bazel_dep(name = "aspect_gazelle_prebuilt", version = "0.0.29")
 bazel_dep(name = "platforms", version = "1.1.0", dev_dependency = True)
 
 bazel_dep(name = "rules_foreign_cc", version = "0.17.0")
-bazel_dep(name = "protobuf", version = "36.2")
+bazel_dep(name = "protobuf", version = "37.0")
 bazel_dep(name = "grpc", version = "1.85.4")
 bazel_dep(name = "rules_python", version = "2.5.2")
 bazel_dep(name = "rules_python_gazelle_plugin", version = "2.5.2")
