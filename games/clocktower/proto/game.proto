@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package games.clocktower.proto;
+
+option go_package = "github.com/shaldengeki/monorepo/games/clocktower/proto";
+
+import "games/clocktower/proto/game_state.proto";
+
+message Game {
+    string id = 1;
+    GameState state = 3;
+}

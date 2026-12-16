@@ -1,0 +1,30 @@
+load("@rules_go//go:def.bzl", "go_binary", "go_library")
+load("//tools/build_rules/api:defs.bzl", "grpc_api_image")
+
+go_library(
+    name = "main_lib",
+    srcs = ["main.go"],
+    importpath = "github.com/shaldengeki/monorepo/games/clocktower/server/main",
+    visibility = ["//visibility:private"],
+    deps = [
+        "//games/clocktower/game_state/in_memory_game_state",
+        "//games/clocktower/proto/server:server_go_proto",
+        "//games/clocktower/rule_set/default_rule_set",
+        "//games/clocktower/server/grpc",
+        "@org_golang_google_grpc//:grpc",
+    ],
+)
+
+go_binary(
+    name = "main",
+    embed = [":main_lib"],
+    visibility = ["//visibility:public"],
+)
+
+grpc_api_image(
+    name = "image",
+    binary = "//games/clocktower/server/main:main",
+    registry = "docker.io",
+    repository = "shaldengeki/tictactoe-server",
+    tag = "latest",
+)

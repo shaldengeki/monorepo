@@ -1,0 +1,30 @@
+{
+  "name": "@monorepo/tictactoe/frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "tailwind:css": "bazel build //games/clocktower/frontend:tailwindcss",
+    "start": "echo TODO",
+    "build": "bazel build //games/clocktower/frontend/...",
+    "build-and-start": "npm run tailwind:css && npm run start",
+    "test": "bazel test //games/clocktower/frontend/..."
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
