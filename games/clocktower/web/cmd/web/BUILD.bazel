@@ -1,0 +1,28 @@
+load("@rules_go//go:def.bzl", "go_binary", "go_library")
+
+go_library(
+    name = "web_lib",
+    srcs = [
+        "handlers.go",
+        "main.go",
+    ],
+    data = [
+        "//games/clocktower/web/ui",
+    ],
+    importpath = "github.com/shaldengeki/monorepo/games/clocktower/web/cmd/web",
+    visibility = ["//visibility:private"],
+    deps = [
+        "//games/clocktower/game_state/in_memory_game_state",
+        "//games/clocktower/proto:proto_go_proto",
+        "//games/clocktower/proto/server:server_go_proto",
+        "//games/clocktower/rule_set/default_rule_set",
+        "//games/clocktower/server/grpc",
+        "@rules_go//go/runfiles:go_default_library",
+    ],
+)
+
+go_binary(
+    name = "web",
+    embed = [":web_lib"],
+    visibility = ["//visibility:public"],
+)
