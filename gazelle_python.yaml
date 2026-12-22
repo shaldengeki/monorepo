@@ -8,7 +8,6 @@ manifest:
   modules_mapping:
     24eba0d76380778f559b__mypyc: isort
     279f5fe85c457387deb8__mypyc: black
-    6ec57f84c680d3a3778b__mypyc: mypy
     alembic: alembic
     asn1crypto: asn1crypto
     ast_serialize: ast_serialize
@@ -20,6 +19,7 @@ manifest:
     blinker: blinker
     boto3: boto3
     botocore: botocore
+    c3c6d6eb3d8a84a684cb__mypyc: mypy
     c787785866c7b801238d__mypyc: tomli
     certifi: certifi
     cfgv: cfgv
@@ -95,4 +95,4 @@ manifest:
     zipp: zipp
   pip_repository:
     name: py_deps
-integrity: a025dbce0587313b5f1a541acbc099fe4ff165f0dcd503c28b665628594d9eb5
+integrity: 3702844c886cd1295740f9755286bac27dd135159c8b785336e84fdffbb9555d
