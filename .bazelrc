@@ -2,6 +2,9 @@
 
 try-import %workspace%/aspect.bazelrc
 
+# disables aspect telemetry
+common --repo_env=DO_NOT_TRACK=1
+
 test --test_output=errors
 
 # passes an argument `--skipLibCheck` to *every* spawn of tsc
