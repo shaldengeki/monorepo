@@ -1251,9 +1251,9 @@ types-flask-cors==6.0.3.20260712 \
     --hash=sha256:05d6dd4c49e2e8e64076b84caf6389d51327e9c4f3a37d4ccf0278b5b0d8daa1 \
     --hash=sha256:308ecfa65c17abc59edbed74258d24099c82f5e94cb1bc4f3016313df4e5e4f0
     # via -r requirements.txt
-types-flask-migrate==4.1.0.20260508 \
-    --hash=sha256:af42934032789f8b4e778c0d07ea22d670e7920894481589bfa18dcfa776376e \
-    --hash=sha256:f22dfd36fe2c14eb533361ad021a26fc7c89079026c3b3b0ebb2d6a48a80b8e0
+types-flask-migrate==4.1.0.20261226 \
+    --hash=sha256:1a6c210f60cd1d25e6f540a6c08ab7bf9b0bde60a6a0c7436e694524030dc38c \
+    --hash=sha256:db872d3895f94c967e76aa45caceb257d6ee6db90da0a2ad88c6edca613065dd
     # via -r requirements.txt
 types-greenlet==3.5.0.20260518 \
     --hash=sha256:2abc0b31a60d10244bba4a9f9e5d19b7254749b14ea85cb2f72eef282fab39f4 \
