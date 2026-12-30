@@ -12,6 +12,8 @@ ts_project(
     tsconfig = "//fitbit_challenges/frontend:tsconfig",
     visibility = ["//visibility:public"],
     deps = [
+        "//:node_modules/@types/jest",
+        "//:node_modules/@types/node",
         "//:node_modules/@apollo/client",
     ],
 )

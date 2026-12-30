@@ -27,6 +27,7 @@ ts_project(
         "//:node_modules/@testing-library/jest-dom",
         "//:node_modules/@testing-library/react",
         "//:node_modules/@types/jest",
+        "//:node_modules/@types/node",
         "//:node_modules/@types/react",
         "//:node_modules/jest-environment-jsdom",
         "//:node_modules/jsdom",

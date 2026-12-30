@@ -11,4 +11,8 @@ ts_project(
     transpiler = "tsc",
     tsconfig = "//mc_manager/frontend:tsconfig",
     visibility = ["//visibility:public"],
+    deps = [
+        "//:node_modules/@types/jest",
+        "//:node_modules/@types/node",
+    ]
 )

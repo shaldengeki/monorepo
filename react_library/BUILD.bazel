@@ -53,6 +53,10 @@ ts_project(
     transpiler = "tsc",
     tsconfig = ":tsconfig",
     visibility = ["//visibility:public"],
+    deps = [
+        "//:node_modules/@types/jest",
+        "//:node_modules/@types/node",
+    ],
 )
 
 ts_project(
@@ -69,6 +73,7 @@ ts_project(
     tsconfig = ":tsconfig",
     visibility = ["//visibility:public"],
     deps = [
+        "//:node_modules/@types/jest",
         "//:node_modules/@types/node",
     ],
 )
@@ -88,6 +93,8 @@ ts_project(
     visibility = ["//visibility:public"],
     deps = [
         "//:node_modules/@testing-library/jest-dom",
+        "//:node_modules/@types/jest",
+        "//:node_modules/@types/node",
     ],
 )
 
@@ -105,6 +112,8 @@ ts_project(
     tsconfig = ":tsconfig",
     visibility = ["//visibility:public"],
     deps = [
+        "//:node_modules/@types/jest",
+        "//:node_modules/@types/node",
         "//:node_modules/@vitejs/plugin-react",
         "//:node_modules/vitest",
     ],
