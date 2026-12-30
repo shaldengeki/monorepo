@@ -4,6 +4,7 @@ multi-ecosystem-groups:
   all:
     schedule:
       interval: "weekly"
+    assignees: ["shaldengeki"]
 
 updates:
   - package-ecosystem: "github-actions"
