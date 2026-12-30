@@ -27,6 +27,10 @@ ts_project(
     transpiler = "tsc",
     tsconfig = "//ark_nova_stats/frontend:tsconfig",
     visibility = ["//visibility:public"],
+    deps = [
+        "//:node_modules/@types/jest",
+        "//:node_modules/@types/node",
+    ],
 )
 
 ts_project(
