@@ -9,16 +9,20 @@ multi-ecosystem-groups:
 updates:
   - package-ecosystem: "github-actions"
     directory: "/"
+    patterns: ["*"]
     multi-ecosystem-group: "all"
 
   - package-ecosystem: "npm"
     directory: "/"
+    patterns: ["*"]
     multi-ecosystem-group: "all"
 
   - package-ecosystem: "pip"
     directory: "/"
+    patterns: ["*"]
     multi-ecosystem-group: "all"
 
   - package-ecosystem: "bazel"
     directory: "/"
+    patterns: ["*"]
     multi-ecosystem-group: "all"
