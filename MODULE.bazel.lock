@@ -5328,8 +5328,8 @@
         "https://files.pythonhosted.org/packages/ba/bc/88f077fde1b3139b714e99db06ed592ecf4fa1b6cbfb54eec50a966f7ecb/types_flask_cors-6.0.3.20260712-py3-none-any.whl": "sha256:308ecfa65c17abc59edbed74258d24099c82f5e94cb1bc4f3016313df4e5e4f0"
       },
       "types-flask-migrate@https://pypi.org/simple": {
-        "https://files.pythonhosted.org/packages/87/cd/31a5b4882cee1ba417cd602d5b55c263c51471cd8cbe4720e17238d9a075/types_flask_migrate-4.1.0.20260508.tar.gz": "sha256:af42934032789f8b4e778c0d07ea22d670e7920894481589bfa18dcfa776376e",
-        "https://files.pythonhosted.org/packages/8a/b8/fe3858bb1848047b938e75001b44442a84e8c7445788f20abf7f7df2f5a2/types_flask_migrate-4.1.0.20260508-py3-none-any.whl": "sha256:f22dfd36fe2c14eb533361ad021a26fc7c89079026c3b3b0ebb2d6a48a80b8e0"
+        "https://files.pythonhosted.org/packages/a7/46/13a8c8ef9d4c882cbe4f50792d4ba3db6dd2223d67c30f1184c6fe043f80/types_flask_migrate-4.1.0.20261226.tar.gz": "sha256:1a6c210f60cd1d25e6f540a6c08ab7bf9b0bde60a6a0c7436e694524030dc38c",
+        "https://files.pythonhosted.org/packages/ac/29/41699ed3142d7ffb020069f1eff60449f6ab05cc63ed64341af3b24a2c42/types_flask_migrate-4.1.0.20261226-py3-none-any.whl": "sha256:db872d3895f94c967e76aa45caceb257d6ee6db90da0a2ad88c6edca613065dd"
       },
       "types-greenlet@https://pypi.org/simple": {
         "https://files.pythonhosted.org/packages/4e/1f/112ebbffe68c40af3bca8e948a9d2df66a53dd7b3124e031e3110fcba3e5/types_greenlet-3.5.0.20260518-py3-none-any.whl": "sha256:ce8f2b59314ffd683648d8f7fc1eab7b7a36a0330adb4a054d0a2157b9624166",
