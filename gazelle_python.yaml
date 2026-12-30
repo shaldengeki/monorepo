@@ -95,4 +95,4 @@ manifest:
     zipp: zipp
   pip_repository:
     name: py_deps
-integrity: 3702844c886cd1295740f9755286bac27dd135159c8b785336e84fdffbb9555d
+integrity: e5617e78dc69b6d1b5cbf6f06157cd7cff67d1a246e15111e476f566d0507e62
